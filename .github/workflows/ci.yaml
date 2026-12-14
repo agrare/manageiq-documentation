@@ -27,6 +27,9 @@ jobs:
     - name: Get manageiq.org repo
       run: git clone https://github.com/ManageIQ/manageiq.org
     - name: Build
+      env:
+        MIQ_REF_REPO: 'https://github.com/agrare/manageiq-documentation'
+        MIQ_REF_BRANCHES: 'master,spassky-bigdecimal-fix,radjabov-bigdecimal-fix,quinteros-bigdecimal-fix,petrosian,oparin,najdorf,morphy,lasker,kasparov,jansa'
       run: |
         cd manageiq.org
         bundle install
